@@ -1,0 +1,7 @@
+opencv-python-headless==4.11.0.86
+mediapipe==0.10.11
+onnxruntime==1.17.1
+numpy==1.26.4
+python-dotenv==1.0.1
+requests==2.31.0
+flask==3.0.2

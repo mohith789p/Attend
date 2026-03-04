@@ -1,0 +1,24 @@
+# Virtual environment
+venv/
+
+# ONNX model (large binary, download via script)
+models/*.onnx
+
+# Database
+data/attendance.db
+
+# Environment config
+.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+Thumbs.db
+.DS_Store
